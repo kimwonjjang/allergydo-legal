@@ -30,6 +30,7 @@ th { background: #f0f4f8; }
 <tr><td>필수</td><td>이메일 주소, 비밀번호(암호화 저장), 별명</td><td>가입·로그인·본인 확인, 제보 순위 표시</td></tr>
 <tr><td>카카오로 가입·로그인할 때</td><td>카카오 회원번호(계정을 구분하는 번호), 카카오에서 제공에 동의한 이메일 주소</td><td>가입·로그인·본인 확인</td></tr>
 <tr><td>Apple로 가입·로그인할 때(아이폰 앱)</td><td>Apple 이 주는 이용자 식별값, 이메일 주소("나의 이메일 가리기"를 고르면 Apple 이 만든 전달용 주소)</td><td>가입·로그인·본인 확인</td></tr>
+<tr><td>카카오에서 서비스와의 연결을 끊었을 때</td><td>연결을 끊은 일시와 이유(카카오계정 페이지에서 연결 해제, 카카오계정 탈퇴 등), 어느 계정인지</td><td>카카오에서 연결이 끊긴 계정의 확인, 문의 대응</td></tr>
 <tr><td>필수(민감정보)</td><td>피하려는 식재료와 이유, 숨은 재료 설정, 미량 설정(아주 적은 양도 피하는지)</td><td>식당·메뉴의 표시 색과 주의 표시를 나에게 맞게 계산</td></tr>
 <tr><td>필수</td><td>동의 기록(항목, 일시, 버전)</td><td>동의 사실 확인</td></tr>
 <tr><td>선택</td><td>제보와 후기(메뉴 이름·가격, 재료 포함 여부와 근거, 식당 상태, 이용 후기)</td><td>다른 이용자에게 식당·메뉴 정보 제공</td></tr>
@@ -47,6 +48,7 @@ th { background: #f0f4f8; }
   <li class="level0"><span class="marker">•</span><span>카카오 로그인이나 Apple로 로그인으로 가입하면 <strong>비밀번호를 받지 않습니다.</strong> 로그인은 카카오·Apple 의 화면에서 이루어지고, 운영자는 카카오·Apple 계정의 비밀번호를 받지 않습니다.</span></li>
   <li class="level0"><span class="marker">•</span><span>카카오의 이메일 주소는 카카오 동의 화면에서 <strong>선택 항목</strong>이며, 동의하지 않아도 가입할 수 있습니다. 카카오 동의 화면에는 닉네임·프로필 사진 항목이 함께 나오지만, 운영자는 이 값을 <strong>보관하지 않습니다</strong>(전달받는 즉시 지웁니다). 서비스에서 쓰는 별명은 가입할 때 이용자가 따로 정합니다.</span></li>
   <li class="level0"><span class="marker">•</span><span>Apple 에는 이메일 주소만 요청하며 이름은 요청하지 않습니다.</span></li>
+  <li class="level0"><span class="marker">•</span><span>카카오로 가입한 이용자가 앱 밖에서(카카오계정 페이지, 카카오톡의 "연결된 서비스 관리") 서비스와의 연결을 끊거나 카카오계정을 탈퇴하면, 카카오가 그 사실을 운영자에게 알려 줍니다. 운영자는 <strong>일시와 이유, 어느 계정인지만 기록</strong>하며 계정과 글은 지우지 않습니다. 카카오로 다시 로그인하면 전과 같이 이용할 수 있습니다. 계정과 자료를 지우려면 앱의 설정에서 계정을 삭제합니다.</span></li>
   <li class="level0"><span class="marker">•</span><span>문의를 보낼 때는 앱 버전과 기기 OS 버전이 자동으로 함께 보내지며, 보내기 전에 무엇이 붙는지 화면에 보여 줍니다. 이름·연락처·건강 정보는 꼭 필요할 때만 적도록 안내합니다.</span></li>
 </ul>
 <h2>2. 저장하지 않는 것</h2>
@@ -59,6 +61,7 @@ th { background: #f0f4f8; }
 <ul class="list">
   <li class="level0"><span class="marker">•</span><span>회원 정보, 설정, 즐겨찾기, 점수·등급: 탈퇴하면 지체 없이 파기합니다.</span></li>
   <li class="level0"><span class="marker">•</span><span>카카오·Apple 에서 받은 정보: 탈퇴하면 지체 없이 파기합니다. 카카오로 가입한 계정은 탈퇴할 때 카카오와의 연결도 함께 끊습니다. Apple로 가입한 계정은 아이폰 앱에서 탈퇴할 때 Apple 의 확인을 한 번 더 거쳐 Apple 과의 연결도 함께 끊습니다. 확인이 되지 않아 연결을 끊지 못했으면 아이폰 설정의 Apple 계정에 있는 "Apple로 로그인" 목록에서 이용자가 직접 지울 수 있습니다.</span></li>
+  <li class="level0"><span class="marker">•</span><span>카카오에서 연결을 끊은 기록: 탈퇴하면 지체 없이 파기합니다.</span></li>
   <li class="level0"><span class="marker">•</span><span>제보와 후기: 탈퇴하면 본인의 기록을 파기합니다. 다른 이용자도 같은 메뉴를 제보했다면 그 메뉴 이름은 제보자를 알 수 없는 형태로 남습니다. 이미 확정된 지난 순위에는 별명 대신 "탈퇴한 사용자"로 남습니다.</span></li>
   <li class="level0"><span class="marker">•</span><span>피드의 글과 댓글: 본인이 지우거나 탈퇴하면 파기합니다. 글을 지우면 그 글에 달린 댓글·도움돼요·신고 기록도 함께 지웁니다. 도움돼요·신고·"이 사람의 글 보지 않기" 기록도 탈퇴하면 파기합니다.</span></li>
   <li class="level0"><span class="marker">•</span><span>문의 내용과 답변: 탈퇴 시 또는 처리 완료 후 1년이 지나면 삭제합니다.</span></li>
@@ -108,6 +111,7 @@ th { background: #f0f4f8; }
   <li class="level0"><span class="marker">•</span><span>2026-12-06 고침: 카카오 로그인과 Apple로 로그인에서 받는 항목을 넣었습니다(1장·3장·5장). 이 로그인 방법이 들어간 앱 버전부터 적용됩니다.</span></li>
   <li class="level0"><span class="marker">•</span><span>2026-12-06 고침: Apple로 가입한 계정도 탈퇴할 때 Apple 과의 연결을 함께 끊는다는 내용으로 바꿨습니다(3장).</span></li>
   <li class="level0"><span class="marker">•</span><span>2026-12-06 고침: 카카오 닉네임·프로필 사진을 보관하지 않도록 바꾸고, 받는 항목에서 뺐습니다(1장).</span></li>
+  <li class="level0"><span class="marker">•</span><span>2026-12-06 고침: 카카오에서 서비스와의 연결을 끊었을 때 남기는 기록을 넣었습니다(1장·3장).</span></li>
 </ul>
 </body>
 </html>
